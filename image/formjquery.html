@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.js" integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=" crossorigin="anonymous"></script>
+
+
+</head>
+<body>
+
+    <script>
+        $("body").html("<div><form><h1>REGISTRATION FORM</h1> <label for='name'><b>NAME:</b></label><input type='text' id='name' placeholder='Enter username'><br><br><label for='Email'><b>E-MAIL</b>:</label><input type='text' id='Email' placeholder='Enter Your Email'><br><br><label for='Phone No'><b>PHONE:</label><input type='tel' id='phone' placeholder='Enter Your Phonme number'><br><br><label for='Password'><b>PASSWORD</b>:</label><input type='password' id='Password' placeholder='Enter Your Password'><br><br><br><button id='btn'>REGISTER</button></form></div>");
+
+        $( "#name" ).trigger( "focus" );
+        // $( "#Email" ).trigger( "focus" );
+        // $( "#phone" ).trigger( "focus" );
+        // $( "#Password" ).trigger( "focus" );
+        // $( "#btn" ).trigger( "focus" );
+
+
+         
+        // $( 'body' ).fadeIn(1000);
+        
+        // $( 'body' ).fadeOut(1000);
+
+        // $('div').slideUp(1000);
+        // $('div').slideDown(1000);
+
+
+        $("div").css({height:'400px','width':'400px','border':'2px solid black','border-radius':'50%','font-size':'10px','background': 'linear-gradient(to bottom, #FF5722, #FFEB3B)', 'box-shadow': '0px 4px 20px rgba(255, 99, 71, 0.6), 0px 8px 30px rgba(255, 165, 0, 0.4), 0px 12px 40px rgba(255, 105, 180, 0.3)','text-align':'center','display':'flex','align-items':'center','justify-content':'center'});
+        $("body").css({height:'100vh','width':'100%','background-image': 'url(backgr.jpg)','background-size':'auto','background-position':'center','display':'flex','align-items':'center','justify-content':'space-evenly'});
+    </script>
+    
+</body>
+</html>

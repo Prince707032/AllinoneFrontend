@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fill ID Card Details</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background: linear-gradient(to right, #003366, #006400);
+        }
+        .id-card {
+            border: 1px solid #000;
+            height: 450px;
+            width: 300px;
+            padding: 20px;
+            margin-top: 20px;
+            text-align: center;
+            border-radius: 10%;
+            margin-left: 40%;
+            background-image: url(image/Vc\ Card\ Template\ Background\,\ Colorful\ Background\,\ Background\ Background\ Image\ And\ Wallpaper\ for\ Free\ Download.jpeg);
+            background-position: center;
+            background-size: cover;
+            border: 3px solid yellow;
+            box-shadow: 5px 5px lightcoral;
+            outline: 3px solid green;
+        }
+        #logo{
+            height: 35px;
+            width: 40%;
+        }
+        #logoone{
+            height: 40px;
+            width: 50%;
+        }
+        .id-card h3 {
+            text-align: center;
+        }
+        .id-card p {
+            margin: 10px 0;
+        }
+        #profile-photo{
+            height: 140px;
+            width: 150px;
+            border: 3px solid red;
+            /* box-shadow: 5px 5px lightcoral; */
+            border-radius: 50%;
+
+        }
+        #btn{
+            width: 120px;
+            padding: 10px;
+            border-radius: 10%;
+            margin-left: 3%;
+            background-image: url(image/btn-removebg-preview.png);
+            background-position: center;
+            background-size: cover;
+            font-weight: bolder;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-size: 25px;
+            color: lightskyblue;
+            box-shadow: 2px 2px 2px 2px black;
+            
+        } 
+        #btntwo{
+            width: 120px;
+            padding: 10px;
+            border-radius: 10%;
+            margin-left: 42%;
+            background-image: url(image/btn.jpg);
+            background-position: center;
+            background-size: cover;
+            font-weight: bolder;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-size: 25px;
+            color: lightskyblue;
+            box-shadow: 2px 2px 2px 2px black;
+
+        }
+        p{
+            font-weight: bolder;
+            color: darkred;
+        }
+        hr{
+            width: 50%;
+        }
+        .footer{
+            width: 100%;
+            height: 40px;
+            /* border: 2px solid black; */
+            display: flex;
+            justify-content: space-between;
+
+        }
+        #what{
+            height: 40px;
+            width: 40px;
+        }
+        #sign{
+            height: 30px;
+            width: 90px;
+        }
+        
+    </style>
+</head>
+<body>
+
+    <div class="id-card">
+        <div id="logo">
+            <img id="logoone"  src="image/exce-removebg-preview.png" alt="">
+        </div>
+
+    
+        <img src="image/user2.png" id="profile-photo"><br><br>
+        <p><strong>Name:</strong> <span id="name"></span></p><hr>
+        <p><strong>Course:</strong> <span id="course"></span></p><hr>
+        <p><strong>Duration:</strong> <span id="duration"></span></p><hr>
+        <p><strong>Id no:</strong> <span id="idno"></span></p><hr>
+        <p><strong>Phone no:</strong> <span id="phone"></span></p><hr>
+
+        <div class="footer">
+            <div> contact us: <br>7070321750</div>
+            
+            <div><img src="image/pwhatsapp(1)(1).png" id="what"></div>
+            
+            <div>director sign <br><img src="image/sign-removebg-preview.png" id="sign"></div>
+            
+        </div>
+
+    </div><br><br>
+    
+
+    <!-- Button to trigger JavaScript -->
+     
+    <button onclick="emptycard()" id="btntwo">HIDE</button>
+    <button onclick="fillIdCard()" id="btn">SHOW</button>
+    
+
+    <script>
+
+        function emptycard() 
+        {
+            document.getElementById("profile-photo").src = "image/user2.png"
+            document.getElementById("name").innerText = "";
+            document.getElementById("course").innerText = "";
+            document.getElementById("duration").innerText = "";
+            document.getElementById("idno").innerText = "";
+            document.getElementById("phone").innerText = "";
+        }
+
+        function fillIdCard() 
+        {
+            document.getElementById("profile-photo").src = "image/pr.jpg"
+            document.getElementById("name").innerText = "Prince Yadav";
+            document.getElementById("course").innerText = "Mern Stack";
+            document.getElementById("duration").innerText = "6months";
+            document.getElementById("idno").innerText = "2024";
+            document.getElementById("phone").innerText = "+91 7070321750";
+        }
+
+    </script>
+
+</body>
+</html>
+

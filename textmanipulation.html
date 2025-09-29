@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.js" integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=" crossorigin="anonymous"></script>
+
+</head>
+<body>
+
+    <!-- <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis tempora dolore aliquam tempore, harum quod quia hic, iure et libero nulla maxime repellat, consequatur aperiam nam omnis non? Nostrum, sed?</p> -->
+
+    <!-- <div></div> -->
+
+    <!-- <h1 id="prince">THIS IS JAVASCRIPT.</h1>
+    <h3></h3>
+
+    <div class="main">
+        <h2>Prince Yadav</h2>
+         <p>From Hindustan</p> 
+    </div>
+
+    <div class="mainTwo">
+        <h2>Yadav</h2>
+         <p>From Bharat </p> 
+    </div> -->
+
+    <script>
+        // $("p").html("<b> Hi! This is Me  Hi! This is Me  Hi! This is Me ❤️</b>");
+        // // $("p").html("<i> Hi! This is Me  Hi! This is Me  Hi! This is Me</i>");
+
+        // $("h3").text("<u> Hi! This is Me</u>");
+        // $("h3").html("<u> Hi! This is Me</u>");
+        // $("h1").html("Hi! This is Jquery❤️");
+
+
+        // $(".main h2").text("Hi! This is Sample Text.");
+        // $(".mainTwo p").text("Hi! This is Sample Text.");
+
+        // $("p").html("<h2><i>PRINCE YADAV</i></h2>");
+        // $("p").css({color:'red','text-align':'center','background-color':'green','font-size':'40px','border':'5px solid black','border-radius':'50%'});
+
+        $("body").html("<div id='one'><b>PRINCE</b></div><div  id='two'><b>PRINCE</b></div><div id='three'><b>PRINCE</b></div><div id='four'><b>PRINCE</b></div>");
+        $("div").css({height:'200px','width':'200px','border':'2px solid black','border-radius':'50%','font-size':'10px','background': 'linear-gradient(to bottom, #FF5722, #FFEB3B)', 'box-shadow': '0px 4px 20px rgba(255, 99, 71, 0.6), 0px 8px 30px rgba(255, 165, 0, 0.4), 0px 12px 40px rgba(255, 105, 180, 0.3)','text-align':'center','display':'flex','align-items':'center','justify-content':'center'});
+        $("body").css({height:'100vh','width':'100%','background-image': 'url(backgr.jpg)','background-size':'auto','background-position':'center','display':'flex','align-items':'center','justify-content':'space-evenly'});
+
+
+        // $("#four").hide();
+
+        
+        $( "#one" ).fadeOut(1000);
+        $( "#one" ).fadeIn(1000);
+        
+        $( "#two" ).fadeIn(1000);
+        $( "#two" ).fadeOut(1000);
+
+        $("#three").slideUp(1000);
+        $("#three").slideDown(1000);
+
+        $("#four").slideDown(1000);
+        $("#four").slideUp(1000);
+        
+
+
+        
+        $(document).ready(function(){
+            // Animate the div with class 'box'
+            $("div").click(function() {
+                // Animate the width, height, and position of the div
+                $(this).animate({
+                    width: "300px",
+                    height: "300px",
+                    left: "300px"
+                }, 2000); // Duration of 1 second
+            });
+            
+        });
+
+        
+    </script>
+    
+</body>
+</html>

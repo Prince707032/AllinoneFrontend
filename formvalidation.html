@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORM VALIDATION IN JAVASCRIPT. </title>
+</head>
+
+<style>
+
+    .containerTwo{
+        height:500px ;
+        width: 400px;
+        border: 2px solid red;
+        border-radius: 10%;
+        background-color: lightgreen;
+        margin-left: 35%;
+    }
+    .container{
+        height: 450px;
+        width: 350px;
+        border: 2px solid black;
+        margin-top: 20px;
+        margin-left: 20px;
+        text-align: center;
+        background-color: lightcoral;
+        border-radius: 10%;
+    }
+    #btn{
+        width: 80%;
+        padding: 10px;
+        border-radius: 10%;
+        font-weight: bold;
+        background-color: cadetblue;
+    }
+
+
+</style>
+
+<body>
+
+    <div class="containerTwo">
+
+        <div class="container">
+           <form id="myform" class="userform">
+               <h1>REGISTRATION FORM👤.</h1>
+               <div class="form-control">
+                   <label for="name">Name</label>
+                   <input type="text" id="name" placeholder="Enter username"><br>
+               
+               </div>
+               <br>
+               <div class="form-control">
+                   <label for="email">Email</label>
+                   <input type="text" id="email" placeholder="Enter Email"><br>
+                   <span style="color: red;" id="email_error"></span>
+               </div>
+               <br> 
+
+               <div class="form-control">
+                   <label for="number">Phone no:</label>
+                   <input type="tel" id="number" placeholder="Enter your phone number"><br>
+                   <span style="color: red;" id="number_error"></span>
+               </div>
+               <br>
+
+               <div class="form-control">
+                   <label for="password">Enter Password</label>
+                   <input type="text" id="password" placeholder="Enter password"><br>
+                   <span style="color: red;" id="password_error"></span>
+               </div>
+
+               <br> 
+
+               <div class="form-control">
+                    <label for="password">Confirm Password</label>
+                    <input type="text" id="Cpassword" placeholder="Re-Enter password"><br>
+                    <span style="color: red;" id="Cpassword_error"></span>
+               </div>
+               <br>
+               <br><br>
+
+               <button id="btn" type="submit">Submit</button><br><br>
+           </form>
+       </div>
+    </div>
+
+
+    <script src="formvalidation.js"></script>
+    
+</body>
+</html>

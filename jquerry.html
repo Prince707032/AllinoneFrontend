@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        #myDiv{
+            height: 300px;
+            width: 300px;
+            border: 2px solid red;
+            align-items: center;
+            justify-content: center;
+            text-align: center; 
+            background: linear-gradient(to right, #FFCC99, #99FF99);
+            margin: auto;
+            position: absolute;
+            left: 0;
+            right: 0;
+            top: 0;
+            bottom: 0;
+        }
+        
+        #myButton{
+            padding: 10px;
+            border-radius: 25%;
+            background: linear-gradient(to right, #003366, #006400);
+            width: 150px;
+            height: 50px;
+            font-weight: bolder;
+            font-size: 20px;
+        }
+        #myButtonTwo{
+            padding: 10px;
+            border-radius: 25%;
+            background: linear-gradient(to right, #003366, #006400);
+            width: 150px;
+            height: 50px;
+            font-weight: bolder;
+            font-size: 20px;
+        }
+        
+        
+    </style>
+
+<script src="https://code.jquery.com/jquery-3.7.1.js" integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=" crossorigin="anonymous"></script>
+
+</head>
+<body>
+
+    <div id="myDiv">
+        <h2 id="heading">Name:</h2>
+        <button id="myButton">Click Me</button>
+        <button id="myButtonTwo">Go Back</button>
+    </div>
+
+
+    <!-- <script>
+
+const button = document.getElementById('myButton');
+
+const buttonTwo = document.getElementById('myButtonTwo');
+
+const heading = document.getElementById('heading');
+    
+    
+button.addEventListener("click", ()=> {
+        
+heading.textContent = "Prince";
+ });
+
+buttonTwo.addEventListener("click", ()=> {
+        
+    heading.textContent = "Name";
+ });
+    </script> -->
+
+        <!-- // $
+        // jQuery -->
+
+        <script>
+            $(document).ready(function()
+           {
+             $("#myButton").click
+             (function()
+             {
+                $("h2").show();
+
+             });
+
+             $("#myButtonTwo").click
+             (function()
+            {
+                $("h2").hide()
+            });
+              
+           });
+        </script>
+
+      
+    
+</body>
+</html>

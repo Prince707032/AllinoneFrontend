@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Form Validation</title>
+    <style>
+        .error {
+            color: red;
+            font-size: 12px;
+            margin-left: 30%;
+        }
+
+        .mainContainer{
+            height: 400px;
+            width: 400px;
+            border: 5px solid green;
+        }
+        button{
+            margin-left: 35px;
+            width: 80%;
+            padding: 10px;
+        }
+        label{
+            margin-left: 40%;
+        }
+        input{
+            margin-left: 10%;
+            width: 70%;
+        }
+        h2{
+            margin-left: 15%;
+        }
+    </style>
+</head>
+<body>
+
+    
+    
+    <form id="loginForm">
+
+        
+        <div class="mainContainer">
+            <h2>REGISTRAION FORM👤</h2>
+            <label for="username">Username:</label><br><br>
+            <input type="text" id="username" name="username">
+            <div id="usernameError" class="error"></div><br>
+
+
+            <label for="username">Phone no:</label><br><br>
+            <input type="tel" id="usercontact" name="usercontact">
+            <div id="contactError" class="error"></div><br>
+
+            <label for="password">Password:</label><br><br>
+            <input type="password" id="password" name="password">
+            <div id="passwordError" class="passworderror"></div><br><br>
+       
+
+        <button type="submit">Login</button>
+    </div>
+    </form>
+
+    <script>
+
+
+        // Select the form and input fields
+        const form = document.getElementById('loginForm');
+        const usernameInput = document.getElementById('username');
+        const passwordInput = document.getElementById('password');
+        const phonedInput = document.getElementById('usercontact');
+        const usernameError = document.getElementById('usernameError');
+        const usercontactError = document.getElementById('contactError');
+        const passwordError = document.getElementById('passwordError');
+        
+        // Add event listener to the form's submit event
+        form.addEventListener('submit', ()=> {
+            event.preventDefault(); // Prevent the form from submitting
+            
+            let valid = true;
+
+            // Validate username
+            if (usernameInput.value.trim() === '') {
+                usernameError.textContent = 'USERNAME IS REQUIRED';
+                valid = false;
+            }
+
+            //validate phone no.
+            
+           
+            const numberPattern = /^\d{10}$/;
+
+           if(!usercontactInput.value.match(numberPattern))
+              {
+                  contactError.innerText = "PLEASE ENTER A VALID NUMBER";
+                  return false;
+              }
+
+            // Validate password
+            if (passwordInput.value.trim() === '') {
+                passwordError.textContent = 'PASSWORD IS REQUIRED';
+                valid = false;
+            } else if (passwordInput.value.length < 6) {
+                passwordError.textContent = 'PASSWORD MUST BE ATLEAST 6 CHARACTER LONG';
+                valid = false;
+            }
+
+            // If everything is valid, submit the form (can add further actions here)
+            if (valid) {
+                alert('Form Submitted Successfully!');
+                // You can now submit the form or perform any other actions
+                // For example, form.submit();
+            }
+        });
+    </script>
+
+</body>
+</html>
